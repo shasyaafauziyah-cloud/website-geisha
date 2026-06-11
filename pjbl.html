@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Portofolio Geisha</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="pjbl.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <h1 class="logo">My Portfolio</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#contact">Kontak</a></li>
+                <li><a href="#projects">Projek</a></li>
+                <li><a href="#form">Form</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="home" id="home">
+
+        <div class="home-text">
+
+            <h2>Halo, Saya Geisha Fauziyah 👋</h2>
+
+            <p>
+                Saya seorang pelajar yang tertarik pada dunia teknologi,
+                seni seperti menyanyi. Saya suka belajar hal baru dan
+                mengembangkan kreativitas.
+            </p>
+
+            <a href="#projects" class="btn">
+                Lihat Selengkapnya
+            </a>
+
+        </div>
+
+        <div class="home-image">
+            <img src="foto smk.jpeg" alt="Foto Geisha">
+        </div>
+
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Kontak Saya</h2>
+
+        <div class="contact-container">
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <h3>Instagram</h3>
+                <p>@gsfh_1</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3>Email</h3>
+                <p>fauziyah@gmail.com</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3>Alamat</h3>
+                <p>Banyumas, Jawa Tengah</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+            <h2>Projek Saya</h2>
+
+        <div class="projects-box">
+
+            <div class="project-card">
+                <i class="fas fa-cash-register project-icon"></i>
+                <h3>Aplikasi Kasir</h3>
+                <p>Aplikasi kasir sederhana untuk berbagai toko menggunakan Python dan Tkinter.</p>
+            </div>
+
+            <div class="project-card">
+                <i class="fas fa-file-alt project-icon"></i>
+                <h3>Website Form</h3>
+                <p>Website formulir sederhana untuk mengumpulkan data dari pengunjung.</p>
+            </div>
+
+            <div class="project-card">
+                <i class="fas fa-map-marked-alt project-icon"></i>
+                <h3>Website Wisata</h3>
+                <p>Portofolio destinasi wisata dengan informasi lengkap dan gambar menarik.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="form-section" id="form">
+
+        <h2>Form Data Diri</h2>
+
+        <div class="container">
+
+            <form id="dataForm">
+
+                <fieldset>
+
+                    <legend>Form Biodata</legend>
+
+                    <div class="input-box">
+                        <label>Nama Lengkap</label>
+                        <input type="text" id="nama" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Alamat</label>
+                        <textarea id="alamat" rows="3" required></textarea>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Tempat Lahir</label>
+                        <input type="text" id="tempatLahir" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Tanggal Lahir</label>
+                        <input type="date" id="tanggalLahir" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Telepon</label>
+                        <input type="tel" id="telepon" required oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+                    </div>
+
+                    <div class="input-box">
+                        <label>Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Password</label>
+                        <input type="password" id="password" required>
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Jenis Kelamin</label><br>
+
+                        <input type="radio" name="jk" value="Laki-laki" required> Laki-laki
+                        <input type="radio" name="jk" value="Perempuan"> Perempuan
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Agama</label><br>
+                        <select id="agama" required>
+                            <option value="">Pilih agama</option>
+                            <option value="Islam">Islam</option>
+                            <option value="Kristen">Kristen</option>
+                            <option value="Katolik">Katolik</option>
+                            <option value="Hindu">Hindu</option>
+                            <option value="Buddha">Buddha</option>
+                        </select>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Hobi</label><br>
+
+                        <input type="checkbox" value="Menyanyi"> Menyanyi <br>
+                        <input type="checkbox" value="Memasak"> Memasak <br>
+                        <input type="checkbox" value="Mendengarkan Musik"> Mendengarkan Musik <br>
+                        <input type="checkbox" value="Desain"> Desain
+
+                    </div>
+
+                    <input type="submit" value="Kirim Data" class="btn-submit">
+
+                </fieldset>
+
+            </form>
+
+            <div class="data-result" id="dataResult" style="display: none;">
+                <h3>Data yang sudah dikirim:</h3>
+                <div id="resultContent"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>© 2026 | Website by Geisha</p>
+
+    </footer>
+
+    <script src="pjbl.js"></script>
+
+</body>
+</html>
